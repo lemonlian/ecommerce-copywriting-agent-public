@@ -1,0 +1,16 @@
+# 生成的专属配置可能含业务口径，默认不入库（模板 template 入库）
+config/product-profile.json
+
+# 凭据
+.env
+*.pem
+*.token
+
+# 系统文件
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
+
+# 注意：专属产品的白皮书、弹药库、客户数据不得放入本通用仓。
+# 这些资料留在对应的私有专属仓。

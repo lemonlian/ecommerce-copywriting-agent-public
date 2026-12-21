@@ -1,0 +1,81 @@
+{
+  "$comment": "产品配置表模板。复制为 product-profile.json，按 onboarding 问答填写。Agent 每次工作前先读此文件。专属事实（产品背景、能力、版本、指标、竞品）都在这里，SKILL.md 只放通用方法。",
+  "schema_version": "1.0",
+
+  "product": {
+    "name": "[产品正式名称]",
+    "brand": "[品牌名，如有区别于产品名]",
+    "brand_aliases": ["[别名/旧称/转写变体，检索时归一]"],
+    "one_line_positioning": "[一句话定位：给谁、解决什么、什么品类]",
+    "industry": "[行业，如：电商客服SaaS]",
+    "target_customers": "[目标客户，如：电商商家、品牌方]"
+  },
+
+  "background": {
+    "company_positioning": "[公司/产品定位，价值主张]",
+    "core_philosophy": "[核心理念，如人机分工、AI劳动力等]",
+    "architecture": "[技术/产品架构要点，如有]",
+    "source_doc": "[背景资料来源名称与位置]"
+  },
+
+  "capabilities": {
+    "list": ["[核心能力1]", "[核心能力2]"],
+    "human_ai_split": "[AI负责什么/人类负责什么]",
+    "high_risk_claims": ["[可作为内部线索但不可未经核验外发的表述]"]
+  },
+
+  "versions": {
+    "scheme": "[版本递进规则，如：4.8→4.9→5.0]",
+    "status_rule": "[区分新增/优化/继承/灰度/正式上线/下一版本的规则]",
+    "current": "[当前版本与状态]"
+  },
+
+  "terminology": {
+    "[错误写法/别名]": "[正式写法]",
+    "RULE": "[归一规则说明，正式输出只用正式写法]"
+  },
+
+  "metrics": {
+    "has_metrics": "[true/false：是否有可核验的指标体系]",
+    "source": "[指标资料来源，如白皮书/后台]",
+    "lookup_rule": "[按平台/业务组/指标名检索的规则]",
+    "levels": ["[平台考核/一级/二级/观测/辅助计算等]"],
+    "no_fabrication": "[目标值缺失时的处理：不补值、不承诺]"
+  },
+
+  "knowledge": {
+    "sources": [
+      {"name": "[资料名]", "date": "[日期]", "type": "[培训/PRD/白皮书/对外资料]", "authority": "[权威级别]", "usage": "[使用规则]"}
+    ],
+    "knowledge_base": "[知识库/飞书/弹药库入口与路由说明，如有]",
+    "conflict_rule": "[新旧资料冲突时的取舍规则]",
+    "refresh_rule": "[套餐/价格/版本/指标等时效性字段的复核规则]"
+  },
+
+  "competitors": {
+    "names": ["[竞品正式名]"],
+    "normalization": {"[别名]": "[正式名]"},
+    "compare_framework": "[同场景证据化比较的维度]",
+    "taboo": "[禁止贬损/推测内幕/绝对化]"
+  },
+
+  "writing": {
+    "value_chain": "[场景→痛点→功能机制→指标/效率价值→边界→行动]",
+    "content_types": ["[客户案例/行业方案/卖点/销售话术/迭代日志/培训稿...]"],
+    "tone": "[语气，如面向客户专业克制、面向销售补充异议处理]",
+    "evidence_rule": "[数字/承诺的证据要求]",
+    "default_delivery": "[默认交付格式]"
+  },
+
+  "constraints": {
+    "forbidden_claims": ["[禁止表述，如：零幻觉/行业第一/保证转化]"],
+    "fact_grading": ["[已确认/培训口径/规划中/待核实/竞品判断]"],
+    "no_fabrication": "[不虚构客户/数据/ROI/证言]"
+  },
+
+  "onboarding": {
+    "completed": false,
+    "completed_at": "",
+    "answered_by": ""
+  }
+}
